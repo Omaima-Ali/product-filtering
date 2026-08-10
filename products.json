@@ -1,0 +1,12 @@
+[
+  { "name": "Laptop", "price": 1200, "category": "electronics" },
+  { "name": "Mouse", "price": 25, "category": "accessory" },
+  { "name": "Keyboard", "price": 75, "category": "accessory" },
+  { "name": "Monitor", "price": 300, "category": "accessory" },
+  { "name": "USB Cable", "price": 8, "category": "accessory" },
+  { "name": "Smartphone", "price": 950, "category": "electronics" },
+  { "name": "Headphones", "price": 60, "category": "accessory" },
+  { "name": "Tablet", "price": 400, "category": "electronics" },
+  { "name": "Webcam", "price": 45, "category": "accessory" },
+  { "name": "External Hard Drive", "price": 90, "category": "electronics" }
+]

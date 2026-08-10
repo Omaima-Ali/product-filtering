@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header-styling">
+        <p class="header-text" > Product Filtering System </p>
+    </header>
+<div class="main-section">
+    <div class="user-selection">
+    <input id="input-category" type="text" placeholder="search products">
+    <select id="category-select">
+  <option value="all">All Categories</option>
+  <option value="electronics">Electronics</option>
+  <option value="accessory">Accessory</option>
+</select>
+
+<select id="sort-select">
+  <option value="ascending">Price: Low to High</option>
+  <option value="descending">Price: High to Low</option>
+</select>
+</div>
+<div class="product-item">
+    <p id="result-count"></p>
+
+    <div class="product-container">
+    <div id="product-list" class="productelements">
+        
+    </div>
+    </div>
+    </div>
+    </div>
+    <script src="app.js" ></script>
+</body>
+</html>
